@@ -1,0 +1,23 @@
+{
+    "name": "skill-bank-reference",
+    "version": "1.0.0",
+    "description": "Skill definitions repository that outputs to JSON gist",
+    "main": "scripts/generate.ts",
+    "scripts": {
+        "generate": "ts-node scripts/generate.ts",
+        "build": "npm run generate"
+    },
+    "keywords": [
+        "skills",
+        "portfolio",
+        "gist"
+    ],
+    "author": "",
+    "license": "MIT",
+    "devDependencies": {
+        "typescript": "^5.0.0",
+        "ts-node": "^10.9.0",
+        "gray-matter": "^4.0.3",
+        "@types/node": "^20.0.0"
+    }
+}

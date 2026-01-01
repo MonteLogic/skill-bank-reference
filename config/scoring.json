@@ -1,0 +1,52 @@
+{
+    "scoring": {
+        "10": {
+            "label": "Extremely Employable",
+            "description": "Highly sought after skill with abundant job opportunities"
+        },
+        "9": {
+            "label": "Very Employable",
+            "description": "In-demand skill with excellent job prospects"
+        },
+        "8": {
+            "label": "Highly Employable",
+            "description": "Strong skill with good career opportunities"
+        },
+        "7": {
+            "label": "Employable",
+            "description": "Useful skill with decent job market presence"
+        },
+        "6": {
+            "label": "Moderately Employable",
+            "description": "Skill with selective opportunities"
+        },
+        "5": {
+            "label": "Developing",
+            "description": "Emerging skill still building market presence"
+        },
+        "4": {
+            "label": "Entry Level",
+            "description": "Beginner skill with foundational knowledge"
+        },
+        "3": {
+            "label": "Learning",
+            "description": "Currently acquiring the skill"
+        },
+        "2": {
+            "label": "Exploring",
+            "description": "Initial exposure to the skill"
+        },
+        "1": {
+            "label": "Awareness",
+            "description": "Basic awareness of the technology"
+        }
+    },
+    "categories": {
+        "Frontend": "Client-side web development technologies",
+        "Backend": "Server-side development technologies",
+        "Languages": "Programming languages",
+        "DevOps": "Development operations and infrastructure",
+        "Cloud": "Cloud platform services",
+        "Databases": "Database management systems"
+    }
+}
