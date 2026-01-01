@@ -1,0 +1,183 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2026-01-01",
+  "skills": [
+    {
+      "id": "aws",
+      "name": "AWS",
+      "category": "Cloud",
+      "currentLevel": "Staff Engineer",
+      "yearsOfExperience": "<1",
+      "yearsOfProfessionalExperience": 0,
+      "employabilityScore": 9,
+      "description": "EC2, S3, Lambda, and basic infrastructure. Learning cloud architecture patterns and serverless deployment strategies.",
+      "projects": [
+        {
+          "title": "Cloud Infrastructure",
+          "description": "AWS deployments and services",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "id": "react",
+      "name": "React",
+      "category": "Frontend",
+      "currentLevel": "Senior",
+      "yearsOfExperience": 5,
+      "yearsOfProfessionalExperience": 4,
+      "employabilityScore": 9,
+      "description": "Building complex UIs with React, including functional components, hooks, context, and state management solutions like Redux and Zustand. Experience with Next.js for server-side rendering and static site generation.",
+      "projects": [
+        {
+          "title": "MoL Blog",
+          "description": "Personal blog built with Next.js and React",
+          "url": "/blog"
+        },
+        {
+          "title": "MySiddur",
+          "description": "Prayer app with complex React components",
+          "url": "/blog/projects/MySiddur"
+        }
+      ]
+    },
+    {
+      "id": "rust",
+      "name": "Rust",
+      "category": "Languages",
+      "currentLevel": "Script Kitty",
+      "yearsOfExperience": 1,
+      "yearsOfProfessionalExperience": 0,
+      "employabilityScore": 6,
+      "description": "Learning systems programming and memory safety concepts. Exploring WebAssembly integration and building small CLI tools.",
+      "projects": [
+        {
+          "title": "PDF Generation",
+          "description": "Rust WASM PDF generation endpoint",
+          "url": "#"
+        }
+      ]
+    },
+    {
+      "id": "typescript",
+      "name": "TypeScript",
+      "category": "Languages",
+      "currentLevel": "Senior",
+      "yearsOfExperience": 4,
+      "yearsOfProfessionalExperience": 3,
+      "employabilityScore": 9,
+      "description": "Strong typing, generics, utility types, and advanced type patterns. Using TypeScript across frontend and backend projects for improved developer experience and code quality.",
+      "projects": [
+        {
+          "title": "MoL Blog",
+          "description": "Full TypeScript implementation",
+          "url": "/blog"
+        }
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "name": "Script Kitty",
+      "description": "Beginning your journey. You can follow tutorials and documentation to accomplish tasks.",
+      "criteria": [
+        "Can set up development environment with guidance",
+        "Follows tutorials and documentation successfully",
+        "Understands basic concepts and terminology",
+        "Less than 1 year of focused experience"
+      ],
+      "color": "#f43f5e"
+    },
+    {
+      "id": 2,
+      "name": "Staff Engineer",
+      "description": "Building competency. You can work independently on standard tasks and understand architectural patterns.",
+      "criteria": [
+        "Works independently on well-defined tasks",
+        "Understands common patterns and best practices",
+        "Can debug issues with some research",
+        "1-3 years of experience"
+      ],
+      "color": "#f59e0b"
+    },
+    {
+      "id": 3,
+      "name": "Senior",
+      "description": "Expert level. You can design and implement complex systems, mentor others, and make architectural decisions.",
+      "criteria": [
+        "Designs and implements complex features",
+        "Mentors junior developers effectively",
+        "Makes sound architectural decisions",
+        "3-5+ years of deep experience"
+      ],
+      "color": "#10b981"
+    },
+    {
+      "id": 4,
+      "name": "Distinguished Engineer",
+      "description": "Industry leader. You influence technology direction, have deep expertise, and are recognized in the community.",
+      "criteria": [
+        "Recognized expert in the technology",
+        "Influences technology direction at org level",
+        "Contributes to open source / community",
+        "5-10+ years with significant impact"
+      ],
+      "color": "#3b82f6"
+    },
+    {
+      "id": 5,
+      "name": "Fellow",
+      "description": "World-class expert. You define industry standards, create foundational technologies, and are globally recognized.",
+      "criteria": [
+        "Defines industry standards and best practices",
+        "Creates foundational technologies or frameworks",
+        "Globally recognized thought leader",
+        "10+ years with transformative contributions"
+      ],
+      "color": "#8b5cf6"
+    }
+  ],
+  "scoring": {
+    "1": {
+      "label": "Awareness",
+      "description": "Basic awareness of the technology"
+    },
+    "2": {
+      "label": "Exploring",
+      "description": "Initial exposure to the skill"
+    },
+    "3": {
+      "label": "Learning",
+      "description": "Currently acquiring the skill"
+    },
+    "4": {
+      "label": "Entry Level",
+      "description": "Beginner skill with foundational knowledge"
+    },
+    "5": {
+      "label": "Developing",
+      "description": "Emerging skill still building market presence"
+    },
+    "6": {
+      "label": "Moderately Employable",
+      "description": "Skill with selective opportunities"
+    },
+    "7": {
+      "label": "Employable",
+      "description": "Useful skill with decent job market presence"
+    },
+    "8": {
+      "label": "Highly Employable",
+      "description": "Strong skill with good career opportunities"
+    },
+    "9": {
+      "label": "Very Employable",
+      "description": "In-demand skill with excellent job prospects"
+    },
+    "10": {
+      "label": "Extremely Employable",
+      "description": "Highly sought after skill with abundant job opportunities"
+    }
+  }
+}
